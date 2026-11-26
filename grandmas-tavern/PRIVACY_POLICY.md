@@ -1,6 +1,6 @@
 # Grandma's Tavern — Privacy Policy
 
-Last updated: 12 November 2026
+Last updated: 26 November 2026
 
 ## 1. Scope and developer
 
@@ -8,19 +8,36 @@ This policy explains how Grandma's Tavern (also titled Grandma's Tavern: A Pinoc
 
 ## 2. Information handled by the game
 
-The game does not require an account and does not automatically collect or transmit personal information to us. The game does not include advertising, advertising identifiers, remote analytics or third-party tracking services.
+The game does not require an account and does not automatically collect or transmit personal information to us. From version 2.6.0, the Android version is free and shows ads supplied by Google AdMob, as described under **Advertising (Android)** below. The iOS and Windows versions show no ads and include no advertising identifiers, remote analytics or third-party tracking services.
 
 The game stores data locally on your device to provide its features. This includes preferences, saved games, tutorial progress, class and run state, item discoveries, achievements, unlocks, gameplay statistics and records. These records let you resume play, retain settings and track progress. They are not automatically uploaded to us.
 
-The game uses internet access for optional features only: **Play a Friend**, the **purchase of the full game** through Google Play on Android or the Apple App Store on iOS, and, on Android, Google Play Games achievements. Single-player modes work without a connection. The game does not request access to your contacts, precise location, camera or microphone.
+The game uses internet access for **Play a Friend**, for **purchases** through Google Play on Android or the Apple App Store on iOS, and, on Android, for Google Play Games achievements and **ads**. Single-player modes work without a connection. The game does not request access to your contacts, precise location, camera or microphone.
 
 ### Play a Friend (online relay)
 
 When you host or join a Play a Friend match, the game connects over an encrypted connection (WSS) to a relay service we operate on Cloudflare. The relay forwards game messages between the two players. It keeps only what it needs to route the match: a random room code, a hashed random session token, connection status and room expiry times. It does not store cards, match state or saved games, and it does not log message contents. Rooms close after at most 6 hours, or 15 minutes if a match never starts. As with any internet service, Cloudflare processes connection information such as IP addresses to deliver and protect the service, under its own privacy policy. To let a guest reconnect after an interruption, the guest's device keeps a small local file with the relay address, room code, session token and expiry, which contains no cards or saves.
 
+### Advertising (Android)
+
+The Android version shows a full-screen ad now and then between matches, never during play. Ads come from Google AdMob, a service of Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, the AdMob software in the game may collect and send to Google:
+
+- your device's Android advertising ID (which you can reset or delete in your device settings) and an app set ID used for analytics and fraud prevention;
+- your IP address, which can indicate your approximate location (such as country or city), and basic device information such as model, operating system and language;
+- how you interact with the game and the ads (for example app launches and whether an ad was shown or tapped), and diagnostic data such as crash logs and ad loading errors.
+
+How Google uses this data is described at [policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites) and in the [Google Privacy Policy](https://policies.google.com/privacy). We do not receive this data ourselves; we only see totals from Google, such as how many ads were shown. Ads are limited to content suitable for teenagers.
+
+**Your choices about ads:**
+
+- **European Economic Area, United Kingdom and Switzerland:** the game asks for your consent with Google's consent form before personalised ads. You can change your answer at any time from **Ad privacy choices** in the game's Settings.
+- **United States:** where state privacy laws give you the right to opt out of the "sale" or "sharing" of personal information for targeted advertising, you can do so from **Ad privacy choices** in Settings.
+- **Advertising ID:** you can reset or delete it in your device settings (for example Settings > Google > Ads, or Settings > Privacy > Ads).
+- **Remove Ads:** on Android, a one-time purchase turns the ads off for good. Players who bought the full game on Android before version 2.6.0 never see ads.
+
 ### Purchases
 
-If you buy the full game, Google Play (Android) or the Apple App Store (iOS) processes the payment and your payment details. We do not receive your payment card details. The game asks the store whether the purchase is owned in order to unlock content, and ownership can be restored on another device signed in to the same Google account or Apple Account. On iOS the game keeps a small local record of the confirmed purchase (the product and transaction identifiers) so the full game stays unlocked offline; it is not sent to us.
+On Android the one-time purchase removes ads; on iOS it unlocks the full game. If you buy it, Google Play (Android) or the Apple App Store (iOS) processes the payment and your payment details. We do not receive your payment card details. The game asks the store whether the purchase is owned (to remove ads on Android or unlock content on iOS), and ownership can be restored on another device signed in to the same Google account or Apple Account. On iOS the game keeps a small local record of the confirmed purchase (the product and transaction identifiers) so the full game stays unlocked offline; it is not sent to us.
 
 
 ### Google Play Games achievements (Android)
@@ -41,7 +58,7 @@ The email, store or other service you use processes your submission under its ow
 
 ## 4. Sharing and platform services
 
-We do not sell personal information or use it for targeted advertising. The game does not share local saves or gameplay records with third parties. During Play a Friend, the moves you make in that match are sent to the other player through the relay.
+We do not sell personal information. On Android, the advertising data described under **Advertising (Android)** goes to Google to provide the ads; the game does not share local saves or gameplay records with third parties. During Play a Friend, the moves you make in that match are sent to the other player through the relay.
 
 Support information you submit may be processed by the communication or hosting providers used to receive and manage your request. We may disclose information when required by law or necessary to protect legal rights or security.
 
@@ -66,7 +83,7 @@ We retain voluntarily submitted support information only as long as reasonably n
 
 ## 6. Children
 
-The game does not ask players to provide their age or personal information during gameplay. We do not knowingly collect children's personal information through the game. If you believe a child has sent us personal information through support or feedback, contact us so we can review and delete it where appropriate.
+The game does not ask players to provide their age or personal information during gameplay. The game is meant for players aged 13 and over and is not directed at children under 13. We do not knowingly collect children's personal information through the game. If you believe a child has sent us personal information through support or feedback, contact us so we can review and delete it where appropriate.
 
 ## 7. Contact and your choices
 
