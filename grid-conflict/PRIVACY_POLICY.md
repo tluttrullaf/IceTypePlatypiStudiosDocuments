@@ -1,6 +1,6 @@
 # Grid Conflict — Privacy Policy
 
-Last updated: 29 November 2026
+Last updated: 21 December 2026
 
 ## 1. Scope and developer
 
@@ -8,21 +8,21 @@ This policy explains how Grid Conflict handles information in its Android, iOS a
 
 ## 2. Information handled by the game
 
-The game does not require an account and does not automatically collect or transmit personal information to us. From version 4.4.0, the Android version is free and shows ads supplied by Google AdMob, as described under **Advertising (Android)** below. The iOS and Windows versions show no ads and include no advertising identifiers. We do not operate our own remote gameplay analytics service. Optional Google Play Games features and the Google SDK data processing described below are provided by Google.
+The game does not require an account and does not automatically collect or transmit personal information to us. From version 4.4.0 on Android and version 5.0.1 on iOS, the game is free and shows ads supplied by Google AdMob, as described under **Advertising (Android and iOS)** below. The Windows version shows no ads and includes no advertising identifiers. We do not operate our own remote gameplay analytics service. Optional Google Play Games features and the Google SDK data processing described below are provided by Google.
 
 The game stores data locally on your device to provide its features. This includes settings, saved matches, move history and replays, recordings, tournament progress, faction and map unlocks, achievements, guided tutorial progress, and gameplay statistics. If you play the **Insane** War difficulty, the game also keeps a small local profile of your War play habits (for example how early you attack or which units you buy) so the computer opponent can adapt. You can clear it at any time with **Settings > Reset AI memory**. None of these records are automatically uploaded to us.
 
-The game uses internet access for **Play with a Friend**, for **purchases** through Google Play on Android or the Apple App Store on iOS, and, on Android, for Google Play Games sign-in and achievements and for **ads**. Single-player modes work without a connection and without signing into Play Games. The game does not request access to your contacts, location, camera or microphone.
+The game uses internet access for **Play with a Friend**, for **purchases** through Google Play on Android or the Apple App Store on iOS, for **ads** on Android and iOS, and, on Android, for Google Play Games sign-in and achievements. Single-player modes work without a connection and without signing into Play Games. The game does not request access to your contacts, location, camera or microphone.
 
 ### Play with a Friend
 
 To start a friend match, the host's device posts a connection offer to a short-lived mailbox service we operate on Cloudflare, and the guest retrieves it with the room code. The offer contains the technical details needed to connect the two devices, including network addresses. Rooms expire within 10 minutes. After connecting, the two devices exchange game moves directly with each other, so each player's device can see the other's network address. Cloudflare's public STUN service helps the devices find a route to each other. As with any internet service, Cloudflare processes connection information such as IP addresses to deliver and protect these services, under its own privacy policy. Share room codes only with people you want to play with.
 
-### Advertising (Android)
+### Advertising (Android and iOS)
 
-The Android version shows a full-screen ad now and then between matches: only when you leave a finished match, at most about once every five minutes, never during play and never in the guided tutorial. Ads come from Google AdMob, a service of Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, the AdMob software in the game may collect and send to Google:
+The Android and iOS versions show a full-screen ad now and then between matches: only when you leave a finished match, at most about once every five minutes, never during play and never in the guided tutorial. Ads come from Google AdMob, a service of Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, the AdMob software in the game may collect and send to Google:
 
-- your device's Android advertising ID (which you can reset or delete in your device settings) and an app set ID used for analytics and fraud prevention;
+- your device's advertising identifier: on Android the Android advertising ID (which you can reset or delete in your device settings) and an app set ID used for analytics and fraud prevention; on iOS Apple's advertising identifier (IDFA) only if you allow tracking when iOS asks, plus Apple's identifier for vendors used for analytics and fraud prevention;
 - your IP address, which can indicate your approximate location (such as country or city), and basic device information such as model, operating system and language;
 - how you interact with the game and the ads (for example app launches and whether an ad was shown or tapped), and diagnostic data such as crash logs and ad loading errors.
 
@@ -32,12 +32,13 @@ How Google uses this data is described at [policies.google.com/technologies/part
 
 - **European Economic Area, United Kingdom and Switzerland:** the game asks for your consent with Google's consent form before personalised ads. You can change your answer at any time from **Ad privacy choices** in the game's Settings.
 - **United States:** where state privacy laws give you the right to opt out of the "sale" or "sharing" of personal information for targeted advertising, you can do so from **Ad privacy choices** in Settings.
-- **Advertising ID:** you can reset or delete it in your device settings (for example Settings > Google > Ads, or Settings > Privacy > Ads).
-- **Remove Ads:** on Android, a one-time purchase turns the ads off for good. Players who bought the full game on Android before version 4.4.0 already own it and never see ads.
+- **Advertising ID:** on Android you can reset or delete it in your device settings (for example Settings > Google > Ads, or Settings > Privacy > Ads).
+- **iOS tracking:** on iOS the game asks once, with Apple's prompt, whether it may track you across other companies' apps and websites. If you choose **Ask App Not to Track**, ads still appear but are not personalised using your advertising identifier. You can change this at any time in Settings > Privacy & Security > Tracking.
+- **Remove Ads:** on Android and iOS, a one-time purchase turns the ads off for good. Players who bought the full game on Android before version 4.4.0, or on iOS before version 5.0.1, already own it and never see ads.
 
 ### Purchases
 
-On Android the one-time purchase removes ads; on iOS it unlocks the full game. If you buy it, Google Play (Android) or the Apple App Store (iOS) processes the payment and your payment details. We do not receive your payment card details. The game asks the store whether the purchase is owned (to remove ads on Android or unlock content on iOS), and ownership can be restored on another device signed in to the same Google account or Apple Account. On iOS the game keeps a small local record of the completed purchase so the unlock works offline.
+On Android and iOS the one-time purchase removes ads. If you buy it, Google Play (Android) or the Apple App Store (iOS) processes the payment and your payment details. We do not receive your payment card details. The game asks the store whether the purchase is owned (to remove ads), and ownership can be restored on another device signed in to the same Google account or Apple Account. On iOS the game keeps a small local record of the completed purchase so it still applies offline.
 
 ### Google Play Games and reviews
 
@@ -57,7 +58,7 @@ The email, store or other service you use processes your submission under its ow
 
 ## 4. Sharing and platform services
 
-We do not sell personal information. On Android, the advertising data described under **Advertising (Android)** goes to Google to provide the ads; the game does not share local saves or gameplay records with third parties. Local saves remain on your device. If you use Google Play Games, achievement progress is sent to Google as described above. During Play with a Friend, match moves are sent to the other player.
+We do not sell personal information. On Android and iOS, the advertising data described under **Advertising (Android and iOS)** goes to Google to provide the ads; the game does not share local saves or gameplay records with third parties. Local saves remain on your device. If you use Google Play Games, achievement progress is sent to Google as described above. During Play with a Friend, match moves are sent to the other player.
 
 Support information you submit may be processed by the communication or hosting providers used to receive and manage your request. We may disclose information when required by law or necessary to protect legal rights or security.
 

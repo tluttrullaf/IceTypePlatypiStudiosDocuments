@@ -1,6 +1,6 @@
 # Grid Conflict — Terms of Service
 
-Last updated: 29 November 2026
+Last updated: 21 December 2026
 
 These terms apply to Grid Conflict, maintained by the developer using the GitHub account **tluttrullaf** ("we", "us"). By installing or playing the game you agree to these terms. If you do not agree, do not use the game.
 
@@ -12,7 +12,7 @@ You may not copy, resell, redistribute, rent, or publicly host the game or its a
 
 ## 2. Purchases
 
-On Android, Grid Conflict is free to play with ads between matches, and a one-time **Remove Ads** purchase through Google Play turns the ads off; players who bought the full game on Android before version 4.4.0 already own it. On iOS, the full game may be unlocked with a one-time purchase through the Apple App Store. Payments, refunds and purchase history are handled by that store under its terms and refund policies. A purchase is tied to the Google account or Apple Account used to make it, and **Restore purchase** on the Remove Ads (Android) or Full Game (iOS) screen restores it on another device signed in to the same account. Ads are supplied by Google AdMob as described in the Privacy Policy.
+On Android and iOS, Grid Conflict is free to play with ads between matches, and a one-time **Remove Ads** purchase through Google Play or the Apple App Store turns the ads off; players who bought the full game on Android before version 4.4.0, or on iOS before version 5.0.1, already own it. Payments, refunds and purchase history are handled by that store under its terms and refund policies. A purchase is tied to the Google account or Apple Account used to make it, and **Restore purchase** on the Remove Ads screen restores it on another device signed in to the same account. Ads are supplied by Google AdMob as described in the Privacy Policy.
 
 ## 3. Play with a Friend
 
