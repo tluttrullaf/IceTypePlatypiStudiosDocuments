@@ -1,6 +1,6 @@
 # Grid Conflict — Privacy Policy
 
-Last updated: 21 December 2026
+Last updated: 1 January 2027
 
 ## 1. Scope and developer
 
@@ -8,9 +8,9 @@ This policy explains how Grid Conflict handles information in its Android, iOS a
 
 ## 2. Information handled by the game
 
-The game does not require an account and does not automatically collect or transmit personal information to us. From version 4.4.0 on Android and version 5.0.1 on iOS, the game is free and shows ads supplied by Google AdMob, as described under **Advertising (Android and iOS)** below. The Windows version shows no ads and includes no advertising identifiers. We do not operate our own remote gameplay analytics service. Optional Google Play Games features and the Google SDK data processing described below are provided by Google.
+The game does not require an account and does not automatically collect or transmit personal information to us. From version 4.4.0 on Android and version 5.0.1 on iOS, the game is free and shows ads supplied by Google AdMob, as described under **Advertising (Android and iOS)** below. The Windows version shows no ads and includes no advertising identifiers. From version 5.2.1 the Android version sends a small set of play events to Google Analytics for Firebase, as described under **Play statistics (Android)** below. Optional Google Play Games features and the Google SDK data processing described below are provided by Google.
 
-The game stores data locally on your device to provide its features. This includes settings, saved matches, move history and replays, recordings, tournament progress, faction and map unlocks, achievements, guided tutorial progress, and gameplay statistics. If you play the **Insane** War difficulty, the game also keeps a small local profile of your War play habits (for example how early you attack or which units you buy) so the computer opponent can adapt. You can clear it at any time with **Settings > Reset AI memory**. None of these records are automatically uploaded to us.
+The game stores data locally on your device to provide its features. This includes settings, saved matches, move history and replays, recordings, tournament progress, faction and map unlocks, achievements, guided tutorial progress, and gameplay statistics. If you play the **Insane** War difficulty, the game also keeps a small local profile of your War play habits (for example how early you attack or which units you buy) so the computer opponent can adapt. You can clear it at any time with **Settings > Reset AI memory**. None of these records are automatically uploaded to us, apart from the play events described under **Play statistics (Android)**.
 
 The game uses internet access for **Play with a Friend**, for **purchases** through Google Play on Android or the Apple App Store on iOS, for **ads** on Android and iOS, and, on Android, for Google Play Games sign-in and achievements. Single-player modes work without a connection and without signing into Play Games. The game does not request access to your contacts, location, camera or microphone.
 
@@ -20,7 +20,7 @@ To start a friend match, the host's device posts a connection offer to a short-l
 
 ### Advertising (Android and iOS)
 
-The Android and iOS versions show a full-screen ad now and then between matches: only when you leave a finished match, at most about once every five minutes, never during play and never in the guided tutorial. Ads come from Google AdMob, a service of Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, the AdMob software in the game may collect and send to Google:
+The Android and iOS versions show full-screen ads between parts of the game: when you leave a match or the guided tutorial and, on Android from version 5.2.1, sometimes as the game opens (from its second launch) or when you return to it after at least a minute away, and after you end a Conquest turn. Ads appear at most about once every five minutes and never during a battle or a tutorial step. You can also choose to watch an ad in return for three matches without ads. Ads come from Google AdMob, a service of Google LLC. To show ads, limit how often you see them, measure them and prevent fraud, the AdMob software in the game may collect and send to Google:
 
 - your device's advertising identifier: on Android the Android advertising ID (which you can reset or delete in your device settings) and an app set ID used for analytics and fraud prevention; on iOS Apple's advertising identifier (IDFA) only if you allow tracking when iOS asks, plus Apple's identifier for vendors used for analytics and fraud prevention;
 - your IP address, which can indicate your approximate location (such as country or city), and basic device information such as model, operating system and language;
@@ -35,6 +35,12 @@ How Google uses this data is described at [policies.google.com/technologies/part
 - **Advertising ID:** on Android you can reset or delete it in your device settings (for example Settings > Google > Ads, or Settings > Privacy > Ads).
 - **iOS tracking:** on iOS the game asks once, with Apple's prompt, whether it may track you across other companies' apps and websites. If you choose **Ask App Not to Track**, ads still appear but are not personalised using your advertising identifier. You can change this at any time in Settings > Privacy & Security > Tracking.
 - **Remove Ads:** on Android and iOS, a one-time purchase turns the ads off for good. Players who bought the full game on Android before version 4.4.0, or on iOS before version 5.0.1, already own it and never see ads.
+
+### Play statistics (Android)
+
+To see where players stop and what to improve, the Android version sends play events to Google Analytics for Firebase, a service of Google LLC: when a match starts or is left, its type, round number and result; the tutorial step reached; when a Conquest turn ends; when an ad is shown; and when the game is opened or put in the background. Google also records a random ID for this installation of the game, when the game was first opened and how long it was used, the device model, operating system, language, and approximate location (country or city) based on the IP address. The advertising ID is not used for play statistics, and they are not used to personalise ads. We do not use them to identify you. Names, room codes, moves, saves and recordings are not sent.
+
+In the European Economic Area, the United Kingdom and Switzerland, these events are sent only if you agree in the consent form. Anyone can turn them off with **Settings > Play statistics**. Nothing is sent for players who own Remove Ads.
 
 ### Purchases
 
@@ -58,7 +64,7 @@ The email, store or other service you use processes your submission under its ow
 
 ## 4. Sharing and platform services
 
-We do not sell personal information. On Android and iOS, the advertising data described under **Advertising (Android and iOS)** goes to Google to provide the ads; the game does not share local saves or gameplay records with third parties. Local saves remain on your device. If you use Google Play Games, achievement progress is sent to Google as described above. During Play with a Friend, match moves are sent to the other player.
+We do not sell personal information. On Android and iOS, the advertising data described under **Advertising (Android and iOS)** goes to Google to provide the ads; the game does not share local saves, recordings or moves with third parties; on Android, play events go to Google as described under **Play statistics (Android)**. Local saves remain on your device. If you use Google Play Games, achievement progress is sent to Google as described above. During Play with a Friend, match moves are sent to the other player.
 
 Support information you submit may be processed by the communication or hosting providers used to receive and manage your request. We may disclose information when required by law or necessary to protect legal rights or security.
 
